@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "466031615447",
+    "firebase_url": "https://createmessage2026-8a0eb-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "createmessage2026-8a0eb",
+    "storage_bucket": "createmessage2026-8a0eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:466031615447:android:375a6d3502335ef263bf92",
+        "android_client_info": {
+          "package_name": "com.example.lab7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfJnsx5URkZ0NuisP-s4klf6tY-J53XbU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
